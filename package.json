@@ -32,7 +32,7 @@
     "zod": "^3.25.67"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.7",
+    "@biomejs/biome": "^2.6.9",
     "@hono/node-server": "^2.1.9",
     "@types/node": "^26.6.6",
     "@typespec/compiler": "^1.18.0",
