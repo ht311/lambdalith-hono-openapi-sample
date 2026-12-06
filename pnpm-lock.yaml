@@ -10,13 +10,13 @@ importers:
     dependencies:
       '@hono/zod-validator':
         specifier: ^0.9.1
-        version: 0.9.1(hono@4.13.19)(zod@3.25.76)
+        version: 0.9.1(hono@4.13.23)(zod@3.25.76)
       '@scalar/hono-api-reference':
         specifier: ^0.12.28
-        version: 0.12.28(hono@4.13.19)
+        version: 0.12.28(hono@4.13.23)
       hono:
-        specifier: ^4.13.19
-        version: 4.13.19
+        specifier: ^4.13.23
+        version: 4.13.23
       yaml:
         specifier: ^2.9.1
         version: 2.9.1
@@ -29,7 +29,7 @@ importers:
         version: 2.6.9
       '@hono/node-server':
         specifier: ^2.1.11
-        version: 2.1.11(hono@4.13.19)
+        version: 2.1.11(hono@4.13.23)
       '@types/node':
         specifier: ^26.6.6
         version: 26.6.6
@@ -854,8 +854,8 @@ packages:
     resolution: {integrity: sha512-QRbvDIbx6YklUe6RxeTeleMR0yv3cYH6PsPZHcnVn7xv7zO1BHN8r0XETu8n6Ye3Q+ahtSarc3WgtNWmehIBfA==}
     engines: {node: '>=18'}
 
-  hono@4.13.19:
-    resolution: {integrity: sha512-KmXvQAXwcAHV+muzbIwoJ23niEB5nMoDVr9WcRkU8mvjUECm/1+7v4Jgp7P7a+H6MLFrh+vXrGonGrGS+RQfkA==}
+  hono@4.13.23:
+    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
     engines: {node: '>=16.9.0'}
 
   https-proxy-agent@7.0.6:
@@ -1367,13 +1367,13 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@hono/node-server@2.1.11(hono@4.13.19)':
+  '@hono/node-server@2.1.11(hono@4.13.23)':
     dependencies:
-      hono: 4.13.19
+      hono: 4.13.23
 
-  '@hono/zod-validator@0.9.1(hono@4.13.19)(zod@3.25.76)':
+  '@hono/zod-validator@0.9.1(hono@4.13.23)(zod@3.25.76)':
     dependencies:
-      hono: 4.13.19
+      hono: 4.13.23
       zod: 3.25.76
 
   '@inquirer/ansi@2.1.0': {}
@@ -1545,10 +1545,10 @@ snapshots:
 
   '@scalar/helpers@0.21.0': {}
 
-  '@scalar/hono-api-reference@0.12.28(hono@4.13.19)':
+  '@scalar/hono-api-reference@0.12.28(hono@4.13.23)':
     dependencies:
       '@scalar/client-side-rendering': 0.4.27
-      hono: 4.13.19
+      hono: 4.13.23
 
   '@scalar/json-magic@0.17.0':
     dependencies:
@@ -1867,7 +1867,7 @@ snapshots:
 
   get-east-asian-width@1.6.0: {}
 
-  hono@4.13.19: {}
+  hono@4.13.23: {}
 
   https-proxy-agent@7.0.6(supports-color@10.2.2):
     dependencies:
