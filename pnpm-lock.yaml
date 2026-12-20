@@ -37,14 +37,14 @@ importers:
         specifier: ^1.19.0
         version: 1.19.0(@types/node@26.6.11)
       '@typespec/http':
-        specifier: ^1.18.0
-        version: 1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))
+        specifier: ^1.19.0
+        version: 1.19.0(@typespec/compiler@1.19.0(@types/node@26.6.11))
       '@typespec/openapi':
         specifier: ^1.18.0
-        version: 1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))(@typespec/http@1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11)))
+        version: 1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@26.6.11)))
       '@typespec/openapi3':
         specifier: ^1.18.0
-        version: 1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))(@typespec/http@1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11)))(@typespec/openapi@1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))(@typespec/http@1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))))
+        version: 1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@26.6.11)))(@typespec/openapi@1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@26.6.11))))
       esbuild:
         specifier: ^0.28.2
         version: 0.28.2
@@ -622,12 +622,12 @@ packages:
     engines: {node: '>=22.0.0'}
     hasBin: true
 
-  '@typespec/http@1.18.0':
-    resolution: {integrity: sha512-5RmsHcfJYIEKanRQDNYs4kRQQBtVDW46sCNdpbG1fgORzqjEP/Nkx+jFRHW99RlLwcAzX5VbrzM2TgzNCmcPfg==}
+  '@typespec/http@1.19.0':
+    resolution: {integrity: sha512-6g8iEFGpUkWmB0ySaHpnJTSM6fdstfXl0hzpyxckA6JaQq55pe3ZRzUH4D8KBtgDyFO5aCN9TrwDKn0JOmvBSg==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
-      '@typespec/compiler': ^1.18.0
-      '@typespec/streams': ^0.88.0
+      '@typespec/compiler': ^1.19.0
+      '@typespec/streams': ^0.89.0
     peerDependenciesMeta:
       '@typespec/streams':
         optional: true
@@ -1644,11 +1644,11 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@typespec/http@1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))':
+  '@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@26.6.11))':
     dependencies:
       '@typespec/compiler': 1.19.0(@types/node@26.6.11)
 
-  '@typespec/openapi3@1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))(@typespec/http@1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11)))(@typespec/openapi@1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))(@typespec/http@1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))))':
+  '@typespec/openapi3@1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@26.6.11)))(@typespec/openapi@1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@26.6.11))))':
     dependencies:
       '@scalar/json-magic': 0.17.0
       '@scalar/openapi-parser': 0.29.28
@@ -1656,14 +1656,14 @@ snapshots:
       '@scalar/types': 0.25.2
       '@typespec/asset-emitter': 0.79.3(@typespec/compiler@1.19.0(@types/node@26.6.11))
       '@typespec/compiler': 1.19.0(@types/node@26.6.11)
-      '@typespec/http': 1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))
-      '@typespec/openapi': 1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))(@typespec/http@1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11)))
+      '@typespec/http': 1.19.0(@typespec/compiler@1.19.0(@types/node@26.6.11))
+      '@typespec/openapi': 1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@26.6.11)))
       yaml: 2.9.1
 
-  '@typespec/openapi@1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))(@typespec/http@1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11)))':
+  '@typespec/openapi@1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))(@typespec/http@1.19.0(@typespec/compiler@1.19.0(@types/node@26.6.11)))':
     dependencies:
       '@typespec/compiler': 1.19.0(@types/node@26.6.11)
-      '@typespec/http': 1.18.0(@typespec/compiler@1.19.0(@types/node@26.6.11))
+      '@typespec/http': 1.19.0(@typespec/compiler@1.19.0(@types/node@26.6.11))
 
   '@vitest/expect@3.2.6':
     dependencies:
